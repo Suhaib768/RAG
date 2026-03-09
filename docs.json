@@ -1,0 +1,26 @@
+[
+ {
+  "title":"Reset Password",
+  "content":"Users can reset their password by going to Settings and selecting Reset Password."
+ },
+ {
+  "title":"Create Account",
+  "content":"Users can create an account by clicking the Sign Up button on the homepage."
+ },
+ {
+  "title":"Delete Account",
+  "content":"To delete an account go to Settings and click Delete Account."
+ },
+ {
+  "title":"Change Email",
+  "content":"Email can be updated from the Profile section in settings."
+ },
+ {
+  "title":"Two Factor Authentication",
+  "content":"Two factor authentication can be enabled in the security settings."
+ },
+ {
+  "title":"Password Rules",
+  "content":"Passwords must contain at least 8 characters with numbers and uppercase letters."
+ }
+]
